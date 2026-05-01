@@ -1,0 +1,299 @@
+@import url(https://cdn.framework.ge/fonts);
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Framework-Sans', sans-serif;
+    box-sizing: border-box;
+    transition: background 0.4s ease, color 0.4s ease;
+}
+
+:root {
+    --bg: #fff;
+    --text: #111;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    
+}
+
+body.dark {
+    --bg: #111;
+    --text: #fff;
+}
+
+header {
+    width: 100%;
+    background: var(--bg);
+}
+
+.header-top {
+    background-color: #c9f0f0;
+    padding: 22px 0;
+    text-align: center;
+    border-top: 1px solid #f3d7c6;
+    box-shadow: 0 -10px 20px rgba(0, 0, 0, 0.25);
+}
+
+.header-top p {
+    font-size: 14px;
+    color: #1c1d1f;
+}
+
+.bold-text {
+    font-weight: bold;
+}
+
+.divider {
+    margin: 0 8px;
+}
+
+.header-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 22px;
+    width: 100%;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: 60%;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.p {
+    font-size: 15px;
+    color: #621ce3;
+    cursor: pointer;
+}
+
+.p:hover {
+    color: #b993ff;
+}
+
+.btn-1 {
+    background-color: #621ce3;
+    color: #fff;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-1:hover {
+    background-color: #831ce3;
+}
+
+.btn-2 {
+    background: none;
+    color: #831ce3;
+    border: 1px solid #831ce3;
+    padding: 10px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.search {
+    position: relative;
+    width: 100%;
+}
+
+.search input {
+    width: 100%;
+    padding: 16px 20px 16px 55px;
+    border-radius: 50px;
+    border: 1px solid #acacac;
+    background: #f5f5f5;
+}
+
+.search-icon {
+    position: absolute;
+    left: 18px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #acacac;
+}
+
+#logo {
+    width: 100px;
+    margin-bottom:12px;
+}
+
+body.dark .header-top {
+    background: #0f2138;
+}
+
+body.dark .header-top p {
+    color: #bfc7d5;
+}
+
+body.dark .search input {
+    background: #0f2138;
+    border: 1px solid #1c1d1f;
+    color: #fff;
+}
+
+.mode-btn {
+    width: 64px;
+    height: 44px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    background: linear-gradient(135deg, #6a5cff, #8f7bff);
+    color: #fff;
+}
+
+body.dark .mode-btn {
+    background: linear-gradient(135deg, #1e2a3a, #0f172a);
+}
+
+
+.main-content {
+    display: flex;
+    width: 100%;
+    height: calc(100vh - 120px);
+}
+
+.section-left {
+    width: 60%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.section-right {
+    width: 40%;
+    background: url(https://frontends.udemycdn.com/components/auth/desktop-illustration-step-2-x1.webp);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    width: 100%;
+    max-width: 340px;
+}
+
+.container svg {
+    width: 60px;
+    height: 60px;
+    color: #621ce3;
+    stroke-width: 1.5;
+}
+
+.google-button {
+    border: 1px solid #cdcdcd;
+    padding: 10px;
+    border-radius: 100px;
+    width: 100%;
+    cursor: pointer;
+}
+
+.or-text {
+    color: #666;
+    font-weight: 300;
+    font-size: 14px;
+}
+
+.email-input,
+.password-input {
+    width: 100%;
+    padding: 12px 16px;
+    border: 1px solid #cdcdcd;
+    border-radius: 10px;
+    font-size: 14px;
+}
+
+.Continue-button,
+.Sign-button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    background-color: #621ce3;
+    color: #fff;
+    border-radius: 100px;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.terms-text {
+    color: #666;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.terms-text a {
+    color: #621ce3;
+}
+
+.terms-text1 a {
+    color: #621ce3;
+    font-weight: 600;
+    font-size: 18px;
+}
+
+.Button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+}
+
+.Button img {
+    height: 42px;
+    width: 42px;
+}
+
+footer {
+    background-color: #c9f0f0;
+    padding: 20px 40px;
+    text-align: center;
+    border-top: 1px solid #e0e0e0;
+    margin-top: 40px;
+}
+
+footer a {
+    text-decoration: none;
+    color: #4d4e4e;
+    font-weight: bold;
+}
+
+
+footer p {
+     color: #4d4e4e;
+}
+
+footer div {
+    margin-top: 8px;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    
+}
+
+
+body.dark footer {
+    background: #0f2138;  
+}
+
+
+a,a:visited {
+    text-decoration: none;
+}
